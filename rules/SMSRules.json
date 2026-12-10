@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "banks": [
+    {
+      "bank": "alinma",
+      "senders": [
+        "alinma",
+        "الانماء",
+        "الإنماء"
+      ],
+      "templates": [
+        {
+          "id": "alinma.salary",
+          "kind": "salary",
+          "dateOrder": "ymd",
+          "pattern": "^Incoming salary transfer\\nAmount: *(?<amount>%num%) *%cur%\\nAccount: *(?<account>%line%)\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.cardRepayment",
+          "kind": "cardRepayment",
+          "dateOrder": "ymd",
+          "pattern": "^Credit card payment has been made:?\\n%card%\\nAmount: *(?<amount>%num%) *%cur%\\nAccount: *(?<account>%line%)\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.internationalPurchase",
+          "kind": "purchase",
+          "dateOrder": "ymd",
+          "pattern": "^International POS Purchase\\nCredit Card: *%card%\\nAccount: *(?<account>%line%)\\nAmount: *(?<foreignAmount>%num%)(?: *(?<foreignCurrency>[A-Z]{3}))?\\nAt: *(?<merchant>%line%)\\nCountry: *(?<country>%line%)\\nOn: *(?<date>%date%) +(?<time>%time%)\\n(?:Transaction fees:%line%\\n)?(?:Rate:%line%\\n)?Total Due: *(?<amount>%num%) *%cur%"
+        },
+        {
+          "id": "alinma.internationalApplePay",
+          "kind": "purchase",
+          "dateOrder": "ymd",
+          "pattern": "^International POS Purchase *- *(?<foreignAmount>%num%)\\n(?<foreignCurrency>[A-Z]{3}) *- *:? *(?<applePay>apple pay)\\nCredit Card:? *%card%\\nAt (?<merchant>[^\\n]+?) - (?<country>%line%)\\nOn:? *(?<date>%date%) +(?<time>%time%)\\n(?:Fees:%line%\\n)?(?:Rate:%line%\\n)?Total Due:? *(?<amount>%num%) *%cur%"
+        },
+        {
+          "id": "alinma.cashDeposit",
+          "kind": "cashDeposit",
+          "dateOrder": "ymd",
+          "pattern": "^Deposit ATM\\nAmount: *(?<amount>%num%) *%cur%\\nTo: *(?<account>%line%)\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.billPayment",
+          "kind": "billPayment",
+          "dateOrder": "ymd",
+          "pattern": "^Bill Payment: *(?:Bills for )?(?<merchant>[^\\n]+?)(?: *- *Bills)?\\nNo: *%line%\\nAmount: *(?<amount>%num%) *%cur%\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.ownAccountsTransfer",
+          "kind": "internalTransfer",
+          "dateOrder": "ymd",
+          "pattern": "^Transfer Between your accounts\\nDebit from: *(?<account>%line%)\\nCredit to: *%line%\\nAmount: *(?<amount>%num%) *%cur%\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.cardStatement",
+          "kind": "statement",
+          "dateOrder": "ymd",
+          "pattern": "^Statement Issuance:?\\nA payment is due for your Credit\\s+Card ending in %card%\\nTotal Due: *%cur% *(?<amount>%num%)\\nMinimum Payment: *%cur% *(?<minimum>%num%)\\nDue Date: *(?<dueDate>%date%)"
+        },
+        {
+          "id": "alinma.applePayPurchase",
+          "kind": "purchase",
+          "dateOrder": "ymd",
+          "pattern": "^Apple Pay Purchase *(?<amount>%num%) *%cur%\\n(?:mada|visa|mastercard|credit)? *card:? *%card%\\nAt:? *(?<merchant>%line%)\\n(?<date>%date%) +(?<time>%time%)",
+          "applePay": true
+        },
+        {
+          "id": "alinma.onlinePurchase",
+          "kind": "purchase",
+          "dateOrder": "ymd",
+          "pattern": "^Online purchase(?: *- *(?<applePay>Apple Pay))?\\n%cur% *(?<amount>%num%)\\n(?:Credit|mada|Debit)? *card:? *%card%\\nAt:? *(?<merchant>%line%)\\n(?<date>%date%) +(?<time>%time%)",
+          "online": true
+        },
+        {
+          "id": "alinma.incomingTransfer",
+          "kind": "incomingTransfer",
+          "dateOrder": "ymd",
+          "pattern": "^Incoming Local Transfer\\nAmount:? *(?<amount>%num%) *%cur%\\nFrom:? *(?<counterparty>%line%)\\nAccount:? *(?<account>%line%)\\n(?:At|On):? *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.outgoingTransfer",
+          "kind": "outgoingTransfer",
+          "dateOrder": "ymd",
+          "pattern": "^Outgoing Local Transfer\\nAmount:? *(?<amount>%num%) *%cur%\\n(?:Fee:? *(?<fee>%num%) *%cur%\\n)?To:? *(?<counterparty>%line%)\\nTo Account: *(?<account>%line%)\\nOn:? *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.refund",
+          "kind": "refund",
+          "dateOrder": "ymd",
+          "pattern": "^Purchase was refunded\\nTo Credit Card: *%card%\\nAmount: *(?<amount>%num%) *%cur%\\nAccount No: *(?<account>%line%)\\nIn: *(?<merchant>%line%)\\n(?:In: *(?<country>%line%)\\n)?On: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alinma.atmWithdrawal",
+          "kind": "atmWithdrawal",
+          "dateOrder": "ymd",
+          "pattern": "^ATM withdrawal\\n(?:mada )?Card: *%card%\\nAmount: *(?<amount>%num%)(?: *%cur%)?\\nIn: *%line%\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        }
+      ]
+    },
+    {
+      "bank": "alRajhi",
+      "senders": [
+        "alrajhi",
+        "al rajhi",
+        "الراجحي"
+      ],
+      "templates": [
+        {
+          "id": "alrajhi.posPurchase",
+          "kind": "purchase",
+          "dateOrder": "dmy",
+          "pattern": "^شراء عبر نقاط البيع\\nبطاقة:? *(?:%card% *[;,،]?)? *[^\\n]*?(?<applePay>-? *ابل باي)?\\nلدى: *(?<merchant>%line%)\\nمبلغ: *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\n(?:رصيد:%line%\\n)?(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alrajhi.onlinePurchase",
+          "kind": "purchase",
+          "dateOrder": "dmy",
+          "pattern": "^شراء إنترنت ب *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nعبر:? *(?:%card% *[;,،]?)? *[^\\n]*?(?<applePay>-? *ابل باي)?\\nل *:? *(?<merchant>%line%)\\n(?:رصيد:%line%\\n)?(?<date>%date%) +(?<time>%time%)",
+          "online": true
+        },
+        {
+          "id": "alrajhi.cardRepayment",
+          "kind": "cardRepayment",
+          "dateOrder": "dmy",
+          "pattern": "^بطاقة [^\\n:]+?: *سداد ب *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nعبر:? *%card% *[;,،] *[^\\n]*\\n(?:رصيد:%line%\\n)?(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alrajhi.outgoingTransfer",
+          "kind": "outgoingTransfer",
+          "dateOrder": "ymd",
+          "pattern": "^حوالة محلية صادرة ب *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nمن: *(?<account>%line%)\\nل *: *(?<counterparty>%line%)\\n(?:رسوم: *(?:%cur% *)?(?<fee>%num%)(?: *%cur%)?\\n)?(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "alrajhi.incomingTransfer",
+          "kind": "incomingTransfer",
+          "dateOrder": "ymd",
+          "pattern": "^حوالة محلية واردة ب *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nل *: *(?<account>%line%)\\nمن: *(?<counterparty>%line%)\\n(?:[^\\n]+\\n)*?(?<date>%date%) +(?<time>%time%)"
+        }
+      ]
+    },
+    {
+      "bank": "sab",
+      "senders": [
+        "sab",
+        "ساب"
+      ],
+      "templates": [
+        {
+          "id": "sab.salary",
+          "kind": "salary",
+          "dateOrder": "ymd",
+          "pattern": "^Salary Transfer\\nTo: *\\**(?<account>\\d+)\\nAmount: *%cur% *(?<amount>%num%)\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "sab.posPurchase",
+          "kind": "purchase",
+          "dateOrder": "ymd",
+          "pattern": "^PoS Purchase\\nSAB [^\\n]*?(?:(?<applePay>apple pay)[^\\n]*?)?Card *\\( *%card% *\\)(?: *from *\\( *\\**(?<account>\\d*)\\** *\\))? *was used at (?<merchant>[^\\n]+?) for %cur% *(?<amount>%num%) on (?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "sab.onlinePurchase",
+          "kind": "purchase",
+          "dateOrder": "ymd",
+          "pattern": "^Online Purchase\\nBy: *(?:%card%)?[^\\n]*?(?:(?<applePay>apple pay)[^\\n]*)?\\nFrom: *\\**(?<account>\\d*)[^\\n]*\\nAmount: *%cur% *(?<amount>%num%)\\nAt: *(?<merchant>%line%)\\nDate: *(?<date>%date%) +(?<time>%time%)",
+          "online": true
+        },
+        {
+          "id": "sab.incomingTransfer",
+          "kind": "incomingTransfer",
+          "dateOrder": "ymd",
+          "pattern": "^Fund Transfer Credited(?: *\\([^)\\n]*\\))?\\nFrom: *(?<counterparty>[^\\n]*)\\nTo: *\\**(?<account>\\d+)\\n(?:[^\\n]+\\n)*?Amount: *%cur% *(?<amount>%num%)\\nOn: *(?<date>%date%) +(?<time>%time%)"
+        }
+      ]
+    },
+    {
+      "bank": "snb",
+      "senders": [
+        "snb",
+        "ahli",
+        "الأهلي",
+        "الاهلي"
+      ],
+      "templates": [
+        {
+          "id": "snb.posPurchase",
+          "kind": "purchase",
+          "dateOrder": "dmy",
+          "pattern": "^شراء *-? *POS\\nب *(?<amount>%num%) *%cur%\\n(?:من *(?<account>[\\d*]+)\\n)?من *(?<merchant>%line%)\\n(?:[^\\n\\d]*?(?<applePay>ابل))?[^\\n\\d]*?%card%\\nفي *:? *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "snb.onlinePurchase",
+          "kind": "purchase",
+          "dateOrder": "dmy",
+          "pattern": "^شراء (?:عبر )?انترنت\\nب *(?<amount>%num%) *%cur%\\n(?:من *(?<account>[\\d*]+)\\n)?من *(?<merchant>%line%)\\n(?:[^\\n\\d]*?(?<applePay>ابل))?[^\\n\\d]*?%card%\\nفي *:? *(?<date>%date%) +(?<time>%time%)",
+          "online": true
+        },
+        {
+          "id": "snb.storePurchase",
+          "kind": "purchase",
+          "dateOrder": "dmy",
+          "pattern": "^شراء نقاط بيع[^\\n]*?(?<applePay>apple pay)?\\nبطاقة[^\\n\\d]*%card%\\n(?:حساب *(?<account>[\\d*]+)\\n)?بمبلغ *(?<amount>%num%) *%cur%\\nمن *(?<merchant>%line%)\\n(?:في (?<country>[^\\n]+)\\n)?في *:? *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "snb.incomingTransfer",
+          "kind": "incomingTransfer",
+          "dateOrder": "dmy",
+          "pattern": "^حوالة واردة(?: محلية)?\\nإلى: *(?<account>%line%)\\nمبلغ: *(?<amount>%num%) *%cur%\\nمن: *(?<counterparty>%line%)\\n(?:[^\\n]+\\n)*?في: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "snb.cashDeposit",
+          "kind": "cashDeposit",
+          "dateOrder": "dmy",
+          "pattern": "^ايداع صراف آلي\\nمبلغ *(?<amount>%num%) *%cur%\\nحساب *(?:\\d*\\*)?(?<account>\\d+)\\nفي *:? *(?<date>%date%) +(?<time>%time%)"
+        }
+      ]
+    },
+    {
+      "bank": "aljazira",
+      "senders": [
+        "aljazira",
+        "bankaljazira",
+        "الجزيرة"
+      ],
+      "templates": [
+        {
+          "id": "aljazira.salary",
+          "kind": "salary",
+          "dateOrder": "ymd",
+          "pattern": "^حوالة واردة راتب\\nمبلغ: *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nإلى: *(?<account>%line%)\\n(?:اسم المرسل: *(?<counterparty>%line%)\\n)?(?:[^\\n]+\\n)*?في: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "aljazira.billPayment",
+          "kind": "billPayment",
+          "dateOrder": "ymd",
+          "pattern": "^سداد فاتورة\\nمن: *(?<account>%line%)\\nمبلغ: *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\n(?:مفوتر:[^\\n]*\\n)?الخدمة: *(?<merchant>%line%)\\n(?:[^\\n]+\\n)*?في: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "aljazira.incomingTransfer",
+          "kind": "incomingTransfer",
+          "dateOrder": "ymd",
+          "pattern": "^عملية حوالة مالية واردة\\nأودعت إلى حساب: *(?<account>%line%)\\nالقيمة: *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nمن: *(?<counterparty>%line%)\\n(?:[^\\n]+\\n)*?في: *(?<date>%date%) +(?<time>%time%)"
+        },
+        {
+          "id": "aljazira.posPurchase",
+          "kind": "purchase",
+          "dateOrder": "dmy",
+          "pattern": "^شراء عبر نقاط البيع *(?:\\( *(?<applePay>apple pay) *\\))?\\nبطاقة[^\\n\\d]*%card%\\nلدى *(?<merchant>%line%)\\nبمبلغ *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nفي *(?<time>%time%) +(?<date>%date%)"
+        }
+      ]
+    },
+    {
+      "bank": "stcBank",
+      "senders": [
+        "stc bank",
+        "stcbank",
+        "stc pay",
+        "stcpay"
+      ],
+      "templates": [
+        {
+          "id": "stcbank.onlinePurchase",
+          "kind": "purchase",
+          "dateOrder": "dmy",
+          "pattern": "^Online Purchase Transaction[ \\n]*Amount:? *(?:%cur% *)?(?<amount>%num%)(?: *%cur%)?\\nFrom:? *(?<merchant>%line%)\\nCard:? *%card%\\nDate:? *(?<date>%date%) +(?<time>%time%)",
+          "online": true
+        }
+      ]
+    }
+  ]
+}

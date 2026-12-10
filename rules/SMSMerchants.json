@@ -1,0 +1,949 @@
+{
+  "version": 1,
+  "categories": {
+    "restaurants": {
+      "nameArabic": "مطاعم",
+      "nameEnglish": "Restaurants",
+      "style": "food"
+    },
+    "groceries": {
+      "nameArabic": "بقالة",
+      "nameEnglish": "Groceries",
+      "style": "groceries"
+    },
+    "delivery": {
+      "nameArabic": "توصيل",
+      "nameEnglish": "Delivery",
+      "style": "delivery",
+      "fallbackStyle": "food"
+    },
+    "coffee": {
+      "nameArabic": "قهوة",
+      "nameEnglish": "Coffee",
+      "style": "coffee"
+    },
+    "fuel": {
+      "nameArabic": "بنزين",
+      "nameEnglish": "Fuel",
+      "style": "transport"
+    },
+    "rides": {
+      "nameArabic": "أوبر وكريم",
+      "nameEnglish": "Uber & Careem",
+      "style": "transport"
+    },
+    "shopping": {
+      "nameArabic": "التسوّق",
+      "nameEnglish": "Shopping",
+      "style": "shopping"
+    },
+    "bills": {
+      "nameArabic": "الفواتير",
+      "nameEnglish": "Bills",
+      "style": "bills"
+    },
+    "health": {
+      "nameArabic": "الصحة",
+      "nameEnglish": "Health",
+      "style": "health"
+    },
+    "outings": {
+      "nameArabic": "الطلعات",
+      "nameEnglish": "Going out",
+      "style": "outings"
+    },
+    "home": {
+      "nameArabic": "البيت",
+      "nameEnglish": "Home",
+      "style": "home"
+    },
+    "selfCare": {
+      "nameArabic": "عناية",
+      "nameEnglish": "Self-care",
+      "style": "selfCare"
+    }
+  },
+  "merchants": [
+    {
+      "id": "jahez",
+      "nameArabic": "جاهز",
+      "nameEnglish": "Jahez",
+      "category": "delivery",
+      "aliases": [
+        "jahez",
+        "جاهز"
+      ]
+    },
+    {
+      "id": "hungerstation",
+      "nameArabic": "هنقرستيشن",
+      "nameEnglish": "HungerStation",
+      "category": "delivery",
+      "aliases": [
+        "hungerstation",
+        "hunger station",
+        "هنقرستيشن",
+        "هنقر ستيشن"
+      ]
+    },
+    {
+      "id": "mrsool",
+      "nameArabic": "مرسول",
+      "nameEnglish": "Mrsool",
+      "category": "delivery",
+      "aliases": [
+        "mrsool",
+        "marsool",
+        "مرسول"
+      ]
+    },
+    {
+      "id": "toyou",
+      "nameArabic": "تويو",
+      "nameEnglish": "ToYou",
+      "category": "delivery",
+      "aliases": [
+        "toyou",
+        "to you",
+        "تويو"
+      ]
+    },
+    {
+      "id": "thechefz",
+      "nameArabic": "ذا شفز",
+      "nameEnglish": "The Chefz",
+      "category": "delivery",
+      "aliases": [
+        "thechefz",
+        "the chefz",
+        "chefz",
+        "ذا شفز"
+      ]
+    },
+    {
+      "id": "keeta",
+      "nameArabic": "كيتا",
+      "nameEnglish": "Keeta",
+      "category": "delivery",
+      "aliases": [
+        "keeta",
+        "كيتا"
+      ]
+    },
+    {
+      "id": "talabat",
+      "nameArabic": "طلبات",
+      "nameEnglish": "Talabat",
+      "category": "delivery",
+      "aliases": [
+        "talabat",
+        "طلبات"
+      ]
+    },
+    {
+      "id": "ninja",
+      "nameArabic": "نينجا",
+      "nameEnglish": "Ninja",
+      "category": "delivery",
+      "aliases": [
+        "ninja",
+        "نينجا"
+      ]
+    },
+    {
+      "id": "panda",
+      "nameArabic": "بنده",
+      "nameEnglish": "Panda",
+      "category": "groceries",
+      "aliases": [
+        "panda",
+        "hyperpanda",
+        "hyper panda",
+        "بنده",
+        "هايبر بنده"
+      ]
+    },
+    {
+      "id": "tamimi",
+      "nameArabic": "أسواق التميمي",
+      "nameEnglish": "Tamimi Markets",
+      "category": "groceries",
+      "aliases": [
+        "tamimi",
+        "altamimi",
+        "al tamimi",
+        "التميمي",
+        "تميمي"
+      ]
+    },
+    {
+      "id": "danube",
+      "nameArabic": "الدانوب",
+      "nameEnglish": "Danube",
+      "category": "groceries",
+      "aliases": [
+        "danube",
+        "الدانوب",
+        "دانوب"
+      ]
+    },
+    {
+      "id": "othaim",
+      "nameArabic": "أسواق العثيم",
+      "nameEnglish": "Othaim Markets",
+      "category": "groceries",
+      "aliases": [
+        "othaim",
+        "alothaim",
+        "al othaim",
+        "العثيم",
+        "عثيم"
+      ]
+    },
+    {
+      "id": "carrefour",
+      "nameArabic": "كارفور",
+      "nameEnglish": "Carrefour",
+      "category": "groceries",
+      "aliases": [
+        "carrefour",
+        "كارفور"
+      ]
+    },
+    {
+      "id": "lulu",
+      "nameArabic": "لولو",
+      "nameEnglish": "LuLu",
+      "category": "groceries",
+      "aliases": [
+        "lulu",
+        "lulu hypermarket",
+        "لولو"
+      ]
+    },
+    {
+      "id": "farm",
+      "nameArabic": "أسواق المزرعة",
+      "nameEnglish": "Farm Superstores",
+      "category": "groceries",
+      "aliases": [
+        "farm superstores",
+        "farm super",
+        "أسواق المزرعة"
+      ]
+    },
+    {
+      "id": "bindawood",
+      "nameArabic": "بن داود",
+      "nameEnglish": "BinDawood",
+      "category": "groceries",
+      "aliases": [
+        "bindawood",
+        "bin dawood",
+        "بن داود"
+      ]
+    },
+    {
+      "id": "manuel",
+      "nameArabic": "مانويل ماركت",
+      "nameEnglish": "Manuel Market",
+      "category": "groceries",
+      "aliases": [
+        "manuel market",
+        "manuel",
+        "مانويل"
+      ]
+    },
+    {
+      "id": "nana",
+      "nameArabic": "نعناع",
+      "nameEnglish": "Nana",
+      "category": "groceries",
+      "aliases": [
+        "nana",
+        "nana direct",
+        "نعناع"
+      ]
+    },
+    {
+      "id": "sadhan",
+      "nameArabic": "أسواق السدحان",
+      "nameEnglish": "Al Sadhan",
+      "category": "groceries",
+      "aliases": [
+        "alsadhan",
+        "al sadhan",
+        "السدحان"
+      ]
+    },
+    {
+      "id": "starbucks",
+      "nameArabic": "ستاربكس",
+      "nameEnglish": "Starbucks",
+      "category": "coffee",
+      "aliases": [
+        "starbucks",
+        "ستاربكس"
+      ]
+    },
+    {
+      "id": "dunkin",
+      "nameArabic": "دانكن",
+      "nameEnglish": "Dunkin'",
+      "category": "coffee",
+      "aliases": [
+        "dunkin",
+        "dunkin donuts",
+        "دانكن"
+      ]
+    },
+    {
+      "id": "barns",
+      "nameArabic": "بارنز",
+      "nameEnglish": "Barn's",
+      "category": "coffee",
+      "aliases": [
+        "barns",
+        "barn's",
+        "بارنز"
+      ]
+    },
+    {
+      "id": "drcafe",
+      "nameArabic": "د. كيف",
+      "nameEnglish": "Dr.Cafe",
+      "category": "coffee",
+      "aliases": [
+        "dr cafe",
+        "drcafe",
+        "دكتور كيف",
+        "د كيف"
+      ]
+    },
+    {
+      "id": "timhortons",
+      "nameArabic": "تيم هورتنز",
+      "nameEnglish": "Tim Hortons",
+      "category": "coffee",
+      "aliases": [
+        "tim hortons",
+        "timhortons",
+        "تيم هورتنز"
+      ]
+    },
+    {
+      "id": "halfmillion",
+      "nameArabic": "هاف مليون",
+      "nameEnglish": "Half Million",
+      "category": "coffee",
+      "aliases": [
+        "half million",
+        "halfmillion",
+        "هاف مليون"
+      ]
+    },
+    {
+      "id": "overdose",
+      "nameArabic": "أوفردوز",
+      "nameEnglish": "Overdose",
+      "category": "coffee",
+      "aliases": [
+        "overdose",
+        "اوفردوز"
+      ]
+    },
+    {
+      "id": "costa",
+      "nameArabic": "كوستا",
+      "nameEnglish": "Costa Coffee",
+      "category": "coffee",
+      "aliases": [
+        "costa",
+        "costa coffee",
+        "كوستا"
+      ]
+    },
+    {
+      "id": "javatime",
+      "nameArabic": "جافا تايم",
+      "nameEnglish": "Java Time",
+      "category": "coffee",
+      "aliases": [
+        "java time",
+        "javatime",
+        "جافا تايم"
+      ]
+    },
+    {
+      "id": "mcdonalds",
+      "nameArabic": "ماكدونالدز",
+      "nameEnglish": "McDonald's",
+      "category": "restaurants",
+      "aliases": [
+        "mcdonalds",
+        "mcdonald's",
+        "mc donalds",
+        "ماكدونالدز"
+      ]
+    },
+    {
+      "id": "kfc",
+      "nameArabic": "كنتاكي",
+      "nameEnglish": "KFC",
+      "category": "restaurants",
+      "aliases": [
+        "kfc",
+        "كنتاكي"
+      ]
+    },
+    {
+      "id": "albaik",
+      "nameArabic": "البيك",
+      "nameEnglish": "Al Baik",
+      "category": "restaurants",
+      "aliases": [
+        "albaik",
+        "al baik",
+        "البيك"
+      ]
+    },
+    {
+      "id": "kudu",
+      "nameArabic": "كودو",
+      "nameEnglish": "Kudu",
+      "category": "restaurants",
+      "aliases": [
+        "kudu",
+        "كودو"
+      ]
+    },
+    {
+      "id": "burgerking",
+      "nameArabic": "برجر كنج",
+      "nameEnglish": "Burger King",
+      "category": "restaurants",
+      "aliases": [
+        "burger king",
+        "burgerking",
+        "برجر كنج"
+      ]
+    },
+    {
+      "id": "herfy",
+      "nameArabic": "هرفي",
+      "nameEnglish": "Herfy",
+      "category": "restaurants",
+      "aliases": [
+        "herfy",
+        "هرفي"
+      ]
+    },
+    {
+      "id": "shawarmer",
+      "nameArabic": "شاورمر",
+      "nameEnglish": "Shawarmer",
+      "category": "restaurants",
+      "aliases": [
+        "shawarmer",
+        "شاورمر"
+      ]
+    },
+    {
+      "id": "dominos",
+      "nameArabic": "دومينوز",
+      "nameEnglish": "Domino's",
+      "category": "restaurants",
+      "aliases": [
+        "dominos",
+        "domino's",
+        "دومينوز"
+      ]
+    },
+    {
+      "id": "pizzahut",
+      "nameArabic": "بيتزا هت",
+      "nameEnglish": "Pizza Hut",
+      "category": "restaurants",
+      "aliases": [
+        "pizza hut",
+        "pizzahut",
+        "بيتزا هت"
+      ]
+    },
+    {
+      "id": "hardees",
+      "nameArabic": "هارديز",
+      "nameEnglish": "Hardee's",
+      "category": "restaurants",
+      "aliases": [
+        "hardees",
+        "hardee's",
+        "هارديز"
+      ]
+    },
+    {
+      "id": "subway",
+      "nameArabic": "صب واي",
+      "nameEnglish": "Subway",
+      "category": "restaurants",
+      "aliases": [
+        "subway",
+        "صب واي"
+      ]
+    },
+    {
+      "id": "maestro",
+      "nameArabic": "ماسترو بيتزا",
+      "nameEnglish": "Maestro Pizza",
+      "category": "restaurants",
+      "aliases": [
+        "maestro pizza",
+        "maestro",
+        "ماسترو"
+      ]
+    },
+    {
+      "id": "romansiah",
+      "nameArabic": "الرومانسية",
+      "nameEnglish": "Al Romansiah",
+      "category": "restaurants",
+      "aliases": [
+        "alromansiah",
+        "al romansiah",
+        "romansiah",
+        "الرومانسية"
+      ]
+    },
+    {
+      "id": "fiveguys",
+      "nameArabic": "فايف قايز",
+      "nameEnglish": "Five Guys",
+      "category": "restaurants",
+      "aliases": [
+        "five guys",
+        "fiveguys"
+      ]
+    },
+    {
+      "id": "aldrees",
+      "nameArabic": "الدريس",
+      "nameEnglish": "Aldrees",
+      "category": "fuel",
+      "aliases": [
+        "aldrees",
+        "al drees",
+        "الدريس"
+      ]
+    },
+    {
+      "id": "sasco",
+      "nameArabic": "ساسكو",
+      "nameEnglish": "SASCO",
+      "category": "fuel",
+      "aliases": [
+        "sasco",
+        "ساسكو"
+      ]
+    },
+    {
+      "id": "petromin",
+      "nameArabic": "بترومين",
+      "nameEnglish": "Petromin",
+      "category": "fuel",
+      "aliases": [
+        "petromin",
+        "بترومين"
+      ]
+    },
+    {
+      "id": "naft",
+      "nameArabic": "نفط",
+      "nameEnglish": "Naft",
+      "category": "fuel",
+      "aliases": [
+        "naft",
+        "نفط"
+      ]
+    },
+    {
+      "id": "adnoc",
+      "nameArabic": "أدنوك",
+      "nameEnglish": "ADNOC",
+      "category": "fuel",
+      "aliases": [
+        "adnoc",
+        "ادنوك"
+      ]
+    },
+    {
+      "id": "uber",
+      "nameArabic": "أوبر",
+      "nameEnglish": "Uber",
+      "category": "rides",
+      "aliases": [
+        "uber",
+        "اوبر"
+      ]
+    },
+    {
+      "id": "careem",
+      "nameArabic": "كريم",
+      "nameEnglish": "Careem",
+      "category": "rides",
+      "aliases": [
+        "careem",
+        "كريم"
+      ]
+    },
+    {
+      "id": "bolt",
+      "nameArabic": "بولت",
+      "nameEnglish": "Bolt",
+      "category": "rides",
+      "aliases": [
+        "bolt"
+      ]
+    },
+    {
+      "id": "jeeny",
+      "nameArabic": "جيني",
+      "nameEnglish": "Jeeny",
+      "category": "rides",
+      "aliases": [
+        "jeeny",
+        "جيني"
+      ]
+    },
+    {
+      "id": "noon",
+      "nameArabic": "نون",
+      "nameEnglish": "noon",
+      "category": "shopping",
+      "aliases": [
+        "noon",
+        "نون"
+      ]
+    },
+    {
+      "id": "amazon",
+      "nameArabic": "أمازون",
+      "nameEnglish": "Amazon",
+      "category": "shopping",
+      "aliases": [
+        "amazon",
+        "amzn",
+        "امازون"
+      ]
+    },
+    {
+      "id": "jarir",
+      "nameArabic": "جرير",
+      "nameEnglish": "Jarir",
+      "category": "shopping",
+      "aliases": [
+        "jarir",
+        "jarir bookstore",
+        "جرير"
+      ]
+    },
+    {
+      "id": "extra",
+      "nameArabic": "إكسترا",
+      "nameEnglish": "eXtra",
+      "category": "shopping",
+      "aliases": [
+        "extra stores",
+        "extrastores",
+        "extra",
+        "اكسترا"
+      ]
+    },
+    {
+      "id": "shein",
+      "nameArabic": "شي إن",
+      "nameEnglish": "SHEIN",
+      "category": "shopping",
+      "aliases": [
+        "shein",
+        "شي ان"
+      ]
+    },
+    {
+      "id": "namshi",
+      "nameArabic": "نمشي",
+      "nameEnglish": "Namshi",
+      "category": "shopping",
+      "aliases": [
+        "namshi",
+        "نمشي"
+      ]
+    },
+    {
+      "id": "centrepoint",
+      "nameArabic": "سنتربوينت",
+      "nameEnglish": "Centrepoint",
+      "category": "shopping",
+      "aliases": [
+        "centrepoint",
+        "centerpoint",
+        "سنتربوينت"
+      ]
+    },
+    {
+      "id": "zara",
+      "nameArabic": "زارا",
+      "nameEnglish": "Zara",
+      "category": "shopping",
+      "aliases": [
+        "zara",
+        "زارا"
+      ]
+    },
+    {
+      "id": "hm",
+      "nameArabic": "إتش آند إم",
+      "nameEnglish": "H&M",
+      "category": "shopping",
+      "aliases": [
+        "h&m",
+        "hm"
+      ]
+    },
+    {
+      "id": "ikea",
+      "nameArabic": "ايكيا",
+      "nameEnglish": "IKEA",
+      "category": "home",
+      "aliases": [
+        "ikea",
+        "ايكيا"
+      ]
+    },
+    {
+      "id": "saco",
+      "nameArabic": "ساكو",
+      "nameEnglish": "SACO",
+      "category": "home",
+      "aliases": [
+        "saco",
+        "ساكو"
+      ]
+    },
+    {
+      "id": "homecentre",
+      "nameArabic": "هوم سنتر",
+      "nameEnglish": "Home Centre",
+      "category": "home",
+      "aliases": [
+        "home centre",
+        "homecentre",
+        "home center",
+        "هوم سنتر"
+      ]
+    },
+    {
+      "id": "abyat",
+      "nameArabic": "أبيات",
+      "nameEnglish": "Abyat",
+      "category": "home",
+      "aliases": [
+        "abyat",
+        "ابيات"
+      ]
+    },
+    {
+      "id": "stc",
+      "nameArabic": "stc",
+      "nameEnglish": "stc",
+      "category": "bills",
+      "aliases": [
+        "stc",
+        "اس تي سي"
+      ]
+    },
+    {
+      "id": "mobily",
+      "nameArabic": "موبايلي",
+      "nameEnglish": "Mobily",
+      "category": "bills",
+      "aliases": [
+        "mobily",
+        "موبايلي"
+      ]
+    },
+    {
+      "id": "zain",
+      "nameArabic": "زين",
+      "nameEnglish": "Zain",
+      "category": "bills",
+      "aliases": [
+        "zain",
+        "زين"
+      ]
+    },
+    {
+      "id": "sec",
+      "nameArabic": "الكهرباء",
+      "nameEnglish": "Saudi Electricity",
+      "category": "bills",
+      "aliases": [
+        "saudi electricity",
+        "alkahraba",
+        "sec",
+        "الكهرباء",
+        "السعودية للكهرباء"
+      ]
+    },
+    {
+      "id": "nwc",
+      "nameArabic": "المياه الوطنية",
+      "nameEnglish": "National Water",
+      "category": "bills",
+      "aliases": [
+        "national water",
+        "nwc",
+        "المياه الوطنية"
+      ]
+    },
+    {
+      "id": "netflix",
+      "nameArabic": "نتفليكس",
+      "nameEnglish": "Netflix",
+      "category": "bills",
+      "aliases": [
+        "netflix",
+        "نتفليكس",
+        "نتفلكس"
+      ]
+    },
+    {
+      "id": "shahid",
+      "nameArabic": "شاهد",
+      "nameEnglish": "Shahid",
+      "category": "bills",
+      "aliases": [
+        "shahid",
+        "شاهد"
+      ]
+    },
+    {
+      "id": "spotify",
+      "nameArabic": "سبوتيفاي",
+      "nameEnglish": "Spotify",
+      "category": "bills",
+      "aliases": [
+        "spotify",
+        "سبوتيفاي"
+      ]
+    },
+    {
+      "id": "anghami",
+      "nameArabic": "أنغامي",
+      "nameEnglish": "Anghami",
+      "category": "bills",
+      "aliases": [
+        "anghami",
+        "انغامي"
+      ]
+    },
+    {
+      "id": "nahdi",
+      "nameArabic": "النهدي",
+      "nameEnglish": "Al Nahdi",
+      "category": "health",
+      "aliases": [
+        "nahdi",
+        "alnahdi",
+        "al nahdi",
+        "النهدي"
+      ]
+    },
+    {
+      "id": "dawaa",
+      "nameArabic": "الدواء",
+      "nameEnglish": "Al-Dawaa",
+      "category": "health",
+      "aliases": [
+        "aldawaa",
+        "al dawaa",
+        "dawaa",
+        "صيدليات الدواء"
+      ]
+    },
+    {
+      "id": "habib",
+      "nameArabic": "مستشفى الحبيب",
+      "nameEnglish": "Dr. Sulaiman Al Habib",
+      "category": "health",
+      "aliases": [
+        "sulaiman al habib",
+        "dr sulaiman alhabib",
+        "alhabib",
+        "الحبيب"
+      ]
+    },
+    {
+      "id": "vox",
+      "nameArabic": "ڤوكس سينما",
+      "nameEnglish": "VOX Cinemas",
+      "category": "outings",
+      "aliases": [
+        "vox",
+        "vox cinemas",
+        "فوكس"
+      ]
+    },
+    {
+      "id": "muvi",
+      "nameArabic": "موڤي",
+      "nameEnglish": "Muvi Cinemas",
+      "category": "outings",
+      "aliases": [
+        "muvi",
+        "muvi cinemas",
+        "موفي"
+      ]
+    },
+    {
+      "id": "amc",
+      "nameArabic": "إيه إم سي",
+      "nameEnglish": "AMC Cinemas",
+      "category": "outings",
+      "aliases": [
+        "amc"
+      ]
+    },
+    {
+      "id": "webook",
+      "nameArabic": "ويبوك",
+      "nameEnglish": "webook",
+      "category": "outings",
+      "aliases": [
+        "webook",
+        "we book",
+        "ويبوك"
+      ]
+    },
+    {
+      "id": "niceone",
+      "nameArabic": "نايس ون",
+      "nameEnglish": "Nice One",
+      "category": "selfCare",
+      "aliases": [
+        "nice one",
+        "niceone",
+        "نايس ون"
+      ]
+    },
+    {
+      "id": "sephora",
+      "nameArabic": "سيفورا",
+      "nameEnglish": "Sephora",
+      "category": "selfCare",
+      "aliases": [
+        "sephora",
+        "سيفورا"
+      ]
+    }
+  ]
+}
