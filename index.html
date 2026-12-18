@@ -1,10 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مدبّر · Mudabbir</title>
-<meta http-equiv="refresh" content="0; url=privacy/">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مدبّر | كم تقدر تصرف لين الراتب؟</title>
+<meta name="description" content="احسب المتاح لك كل يوم بعد الفواتير والأقساط والادّخار. جرّب حاسبة مدبّر وتعرّف على تسجيل المشتريات من رسائل البنك.">
+<meta name="theme-color" content="#f7f9ff"><link rel="icon" href="landing/icon.png">
+<link rel="stylesheet" href="landing/style.css"><script defer src="landing/app.js"></script>
 </head>
-<body><p><a href="privacy/">سياسة الخصوصية · Privacy Policy</a></p></body>
-</html>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h.2m3.8 0h.2m3.8 0h.2M8 17h.2m3.8 0h.2m3.8 0h.2"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2L3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12H22"/></symbol>
+</svg>
+<div class="sky" id="top">
+<header class="wrap"><a class="brand" href="#top"><img alt="" width="46" height="46" src="landing/icon.png"><span data-en="Mudabbir">مدبّر</span></a>
+<nav><a href="#features" data-en="Features">المزايا</a><a href="#trust" data-en="Privacy">الخصوصية</a><a href="support/" data-en="Support">الدعم</a></nav>
+<button id="lang"><svg><use href="#globe"/></svg><span data-en="العربية">English</span></button></header>
+<main class="wrap hero">
+<div class="copy">
+<div class="soon"><i></i><span data-en="Coming soon to iPhone">قريبًا على الآيفون</span></div>
+<h1><span data-en="How much can">كم تقدر تصرف</span><br><em data-en="you spend">لين الراتب؟</em><span class="onlyEn"> until payday?</span></h1>
+<p data-en="Mudabbir factors in spending, upcoming bills and savings, then shows what’s left for each day until payday.">مدبّر يحسب مصاريفك والتزاماتك وادّخارك، ويقول لك كم تقدر تصرف كل يوم لين ينزل راتبك.</p>
+<div class="actions"><button class="primary try"><svg><use href="#calc"/></svg><span data-en="Try the calculator">جرّب الحاسبة</span></button><a href="#features"><span data-en="Explore the app">اكتشف مدبّر</span> ↓</a></div>
+</div>
+<div class="scene">
+<div class="sun"></div><div class="orbit"></div><b class="star">✦</b><b class="star s2">✦</b>
+<div class="phone"><img src="landing/01.jpg" alt="شاشة مدبّر تعرض ٢٨٨٦ ريال متاحة لمدة ١٢ يوم" data-alt="Mudabbir shows SAR 2,886 available over 12 days"></div>
+<div class="float"><div class="cup"><svg viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a3 3 0 0 1 0 6h-2M7 5V3m4 2V2m4 3V3"/></svg></div><div><strong data-en="Coffee · SAR 22">قهوة · 22 ريال</strong><small data-en="Logged automatically">تسجّلت تلقائيًا</small></div><b>✓</b></div>
+</div>
+</main></div>
+<section id="features"><div class="wrap feature">
+<div><small data-en="INSIDE MUDABBIR">داخل مدبّر</small><h2 data-en="From payday to payday">من راتب لراتب</h2>
+<div id="choices">
+<button data-image="02" aria-expanded="true"><span data-en="Buy a coffee. Skip the typing.">قهوتك تتسجّل لحالها</span><span data-en="Set up Shortcuts once. After you pay, a matching bank message triggers the shortcut and Mudabbir logs the purchase. You can always enter it manually.">فعّل اختصارات الآيفون مرّة. بعد ما تدفع وتوصلك رسالة من البنك تطابق شروطك، مدبّر يسجّل المشتريات تلقائيًا. وتقدر تسجّل يدويًا بأي وقت.</span></button>
+<button data-image="04" aria-expanded="false"><span data-en="Keep bills covered">احسب حساب التزاماتك</span><span data-en="See upcoming rent, bills and installments. Mudabbir deducts what’s due before payday from your spending allowance.">تابع الإيجار والفواتير وأقساط تابي وتمارا. مدبّر يخصم اللي عليك قبل الراتب الجاي من المبلغ المتاح للصرف.</span></button>
+<button data-image="05" aria-expanded="false"><span data-en="Save for the trip">خلّ للسفرة نصيب</span><span data-en="Set a goal for travel or Eid. Your savings jar shows how much to put aside each payday.">حدّد هدفك للسفر أو العيد، وشوف كم تحتاج تحط في حصّالتك مع كل راتب.</span></button>
+<button data-image="07" aria-expanded="false"><span data-en="See where your salary goes">اعرف وين راح راتبك</span><span data-en="See which categories take the biggest share of your salary and compare spending with last month.">شوف أكثر الفئات اللي تاخذ من راتبك وقارن صرفك بالشهر اللي فات.</span></button>
+</div>
+<div id="purchase"><button type="button" id="coffee" data-en="Try a SAR 22 coffee purchase">جرّب شراء قهوة بـ 22 ريال</button><div id="receipt" role="status"></div></div>
+</div><div class="preview"><div class="phone"><img id="screen" src="landing/02.jpg" alt="إعداد تسجيل المشتريات" loading="lazy"></div></div>
+</div></section>
+<section id="trust" class="wrap"><svg><use href="#shield"/></svg><h2 data-en="You decide what to share">رسائل البنك؟ القرار لك</h2>
+<p data-en="Use Mudabbir manually without a bank login. If you enable Shortcuts, it passes the text of messages matching your rules to Mudabbir for processing on your iPhone. You can turn it off anytime.">تقدر تستخدم مدبّر يدويًا بدون ربط حسابك البنكي. إذا فعّلت الاختصارات، تمرّر لمدبّر نص الرسائل اللي تطابق شروطك، ويعالجها على آيفونك. وتقدر توقفها متى ما تبي.</p>
+<a href="privacy/" data-en="Read the privacy policy">اقرأ سياسة الخصوصية</a></section>
+<footer class="wrap"><a class="brand" href="#top"><img src="landing/icon.png" alt="" width="38" height="38"><span data-en="Mudabbir">مدبّر</span></a><a href="support/" data-en="Help & support">الدعم والمساعدة</a><button class="try" data-en="Try the calculator">جرّب الحاسبة</button></footer>
+<dialog aria-labelledby="title"><form method="dialog"><button id="close" aria-label="إغلاق" data-label="Close">×</button></form>
+<h2 id="title" data-en="Until payday">لين الراتب</h2><p data-en="Edit the sample amounts in SAR. Your numbers stay in this page and reset when you close the calculator.">غيّر أرقام المثال بالريال. الأرقام تبقى في هالصفحة وتنمسح إذا قفلت الحاسبة.</p>
+<form id="values" autocomplete="off">
+<label><span data-en="Salary">الراتب</span><input inputmode="decimal" value="15000"></label>
+<label><span data-en="Already spent">اللي صرفته</span><input inputmode="decimal" value="7564"></label>
+<label><span data-en="Bills and payments due">التزامات لين الراتب</span><input inputmode="decimal" value="3891"></label>
+<label><span data-en="Savings">الادّخار</span><input inputmode="decimal" value="659"></label>
+<label><span data-en="Days left">الأيام الباقية</span><input inputmode="numeric" value="12"></label>
+<output aria-live="polite"></output>
+</form></dialog>
+</body></html>
