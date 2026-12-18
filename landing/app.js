@@ -5,6 +5,7 @@ let timer;
 const title=document.title;
 const labels=all('[data-en]').map(node=>[node,node.textContent]);
 function language(){
+ const offset=Math.abs(rail.scrollLeft);
  en=location.hash==='#en'||new URLSearchParams(location.search).get('lang')==='en';
  document.documentElement.lang=en?'en':'ar';
  document.documentElement.dir=en?'ltr':'rtl';
@@ -21,6 +22,7 @@ function language(){
  $('#next').textContent=en?'→':'←';
  $('#close').ariaLabel=en?'Close':'إغلاق';
  all('a[href^="support/"],a[href^="privacy/"]').forEach(a=>a.hash=en?'en':'ar');
+ rail.scrollTo({left:en?offset:-offset,behavior:'instant'});
  resetCoffee();position();
 }
 $('#lang').onclick=()=>{history.replaceState(null,'',location.pathname+(en?'':'?lang=en'));language()};
@@ -97,3 +99,28 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
 all('.reveal').forEach(el=>observer.observe(el));
 
 window.addEventListener("load", position);
+
+const dock=$('#dock'),links=all('#dock a'),destinations=links.map(a=>$(a.hash));
+let current=-1;
+function updateDock(){
+ const visible=scrollY>Math.min(165,innerHeight*.19);
+ if(visible!==dock.classList.contains('up')){
+  dock.classList.toggle('up',visible);
+  dock.inert=!visible;
+ }
+ const index=destinations.reduce((active,section,i)=>section.getBoundingClientRect().top<=innerHeight*.38?i:active,0);
+ if(index===current)return;
+ current=index;
+ links.forEach((a,i)=>{
+  if(i===index)a.setAttribute('aria-current','location');
+  else a.removeAttribute('aria-current');
+ });
+ dock.style.setProperty('--active',(en?index:links.length-index-1)*100+'%');
+ dock.setAttribute('aria-label',en?'Page sections':'أقسام الصفحة');
+}
+for(const event of ['scroll','resize','pageshow','hashchange'])window.addEventListener(event,updateDock,{passive:true});
+$('#lang').addEventListener('click',()=>{current=-1;updateDock()});
+updateDock();
+all('#math .split>div:first-child,#coffeeStory>div:last-child,#features .wrap>h2,article,#trust details,.end h2').forEach(el=>{
+ el.classList.add('enter');observer.observe(el);
+});
