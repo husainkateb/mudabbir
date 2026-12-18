@@ -5,7 +5,7 @@
 <title>مدبّر | كم تقدر تصرف لين الراتب؟</title>
 <meta name="description" content="احسب المتاح لك كل يوم بعد الفواتير والأقساط والادّخار. جرّب حاسبة مدبّر وتعرّف على تسجيل المشتريات من رسائل البنك.">
 <meta name="theme-color" content="#f7f9ff"><link rel="icon" href="landing/icon.png">
-<link rel="stylesheet" href="landing/style.css"><script defer src="landing/app.js"></script>
+<link rel="stylesheet" href="landing/style.css?v=2"><script defer src="landing/app.js?v=2"></script>
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -15,14 +15,14 @@
 </svg>
 <div class="sky" id="top">
 <header class="wrap"><a class="brand" href="#top"><img alt="" width="46" height="46" src="landing/icon.png"><span data-en="Mudabbir">مدبّر</span></a>
-<nav><a href="#features" data-en="Features">المزايا</a><a href="#trust" data-en="Privacy">الخصوصية</a><a href="support/" data-en="Support">الدعم</a></nav>
+<nav><a href="#math" data-en="How it works">كيف يحسبها؟</a><a href="#features" data-en="Features">المزايا</a><a href="#trust" data-en="Privacy">الخصوصية</a><a href="support/" data-en="Support">الدعم</a></nav>
 <button id="lang"><svg><use href="#globe"/></svg><span data-en="العربية">English</span></button></header>
 <main class="wrap hero">
 <div class="copy">
 <div class="soon"><i></i><span data-en="Coming soon to iPhone">قريبًا على الآيفون</span></div>
 <h1><span data-en="How much can">كم تقدر تصرف</span><br><em data-en="you spend">لين الراتب؟</em><span class="onlyEn"> until payday?</span></h1>
-<p data-en="Mudabbir factors in spending, upcoming bills and savings, then shows what’s left for each day until payday.">مدبّر يحسب مصاريفك والتزاماتك وادّخارك، ويقول لك كم تقدر تصرف كل يوم لين ينزل راتبك.</p>
-<div class="actions"><button class="primary try"><svg><use href="#calc"/></svg><span data-en="Try the calculator">جرّب الحاسبة</span></button><a href="#features"><span data-en="Explore the app">اكتشف مدبّر</span> ↓</a></div>
+<p data-en="Mudabbir is an iPhone app that tracks your spending. It subtracts upcoming bills, installments and savings from what’s left of your salary, then shows how much you can spend each day.">مدبّر تطبيق آيفون يتابع مصاريفك. يخصم الفواتير والأقساط والادّخار من باقي راتبك، ويعطيك رقم واضح تعرف منه كم تقدر تصرف كل يوم.</p>
+<div class="actions"><button class="primary try"><svg><use href="#calc"/></svg><span data-en="Try the calculator">جرّب الحاسبة</span></button><a href="#math"><span data-en="See an example">شوف مثال</span> ↓</a></div>
 </div>
 <div class="scene">
 <div class="sun"></div><div class="orbit"></div><b class="star">✦</b><b class="star s2">✦</b>
@@ -30,20 +30,42 @@
 <div class="float"><div class="cup"><svg viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a3 3 0 0 1 0 6h-2M7 5V3m4 2V2m4 3V3"/></svg></div><div><strong data-en="Coffee · SAR 22">قهوة · 22 ريال</strong><small data-en="Logged automatically">تسجّلت تلقائيًا</small></div><b>✓</b></div>
 </div>
 </main></div>
-<section id="features"><div class="wrap feature">
-<div><small data-en="INSIDE MUDABBIR">داخل مدبّر</small><h2 data-en="From payday to payday">من راتب لراتب</h2>
-<div id="choices">
-<button data-image="02" aria-expanded="true"><span data-en="Buy a coffee. Skip the typing.">قهوتك تتسجّل لحالها</span><span data-en="Set up Shortcuts once. After you pay, a matching bank message triggers the shortcut and Mudabbir logs the purchase. You can always enter it manually.">فعّل اختصارات الآيفون مرّة. بعد ما تدفع وتوصلك رسالة من البنك تطابق شروطك، مدبّر يسجّل المشتريات تلقائيًا. وتقدر تسجّل يدويًا بأي وقت.</span></button>
-<button data-image="04" aria-expanded="false"><span data-en="Keep bills covered">احسب حساب التزاماتك</span><span data-en="See upcoming rent, bills and installments. Mudabbir deducts what’s due before payday from your spending allowance.">تابع الإيجار والفواتير وأقساط تابي وتمارا. مدبّر يخصم اللي عليك قبل الراتب الجاي من المبلغ المتاح للصرف.</span></button>
-<button data-image="05" aria-expanded="false"><span data-en="Save for the trip">خلّ للسفرة نصيب</span><span data-en="Set a goal for travel or Eid. Your savings jar shows how much to put aside each payday.">حدّد هدفك للسفر أو العيد، وشوف كم تحتاج تحط في حصّالتك مع كل راتب.</span></button>
-<button data-image="07" aria-expanded="false"><span data-en="See where your salary goes">اعرف وين راح راتبك</span><span data-en="See which categories take the biggest share of your salary and compare spending with last month.">شوف أكثر الفئات اللي تاخذ من راتبك وقارن صرفك بالشهر اللي فات.</span></button>
-</div>
-<div id="purchase"><button type="button" id="coffee" data-en="Try a SAR 22 coffee purchase">جرّب شراء قهوة بـ 22 ريال</button><div id="receipt" role="status"></div></div>
-</div><div class="preview"><div class="phone"><img id="screen" src="landing/02.jpg" alt="إعداد تسجيل المشتريات" loading="lazy"></div></div>
+<section id="math"><div class="wrap split">
+<div><small data-en="A PAYDAY EXAMPLE">مثال من راتبك</small>
+<h2 data-en="Your balance says SAR 7,436. Can you spend it all?">بحسابك 7,436 ريال. تقدر تصرفها كلّها؟</h2>
+<p data-en="Say you’ve spent SAR 7,564 of a SAR 15,000 salary. You still have rent and bills due, and you’re saving for a trip. Here’s what’s actually available for the next 12 days.">تخيّل راتبك 15,000 ريال وصرفت منه 7,564. باقي عليك إيجار وفواتير، وحاط مبلغ للسفرة. خلّنا نشوف وش يبقى لك في الـ 12 يوم الجاية.</p>
+<button class="try gold" data-en="Try my own numbers">جرّبها على راتبك</button></div>
+<div class="paper reveal">
+<div><span data-en="Balance after spending">الرصيد بعد المصاريف</span><b>7,436</b></div>
+<div><span data-en="Bills and commitments">الفواتير والالتزامات</span><b>− 3,891</b></div>
+<div><span data-en="Savings for travel">ادّخار للسفرة</span><b>− 659</b></div>
+<div class="sum"><span data-en="Available until payday">المتاح لين الراتب</span><b>2,886</b></div>
+<div class="bar"><i></i><i></i><i></i></div>
+<strong data-en="About SAR 240 a day">حوالي 240 ريال باليوم</strong>
+<span data-en="SAR 2,886 ÷ 12 days">2,886 ريال على 12 يوم</span>
+</div></div></section>
+<section id="coffeeStory" class="wrap split">
+<div class="photo reveal"><img src="landing/cafe.jpg" loading="lazy" alt="" width="1254" height="1254">
+<div class="notice" role="status"><img width="44" height="44" alt="" src="landing/icon.png"><div><b id="noticeTitle"></b><div id="receipt"></div></div></div></div>
+<div><small data-en="TRY A SAMPLE PURCHASE">جرّب عملية شراء وهمية</small>
+<h2 data-en="You paid for coffee. Who entered the expense?">دفعت للقهوة. مين سجّلها؟</h2>
+<p data-en="Set up iPhone Shortcuts once. After you pay, a matching bank text reaches Mudabbir through the shortcut. Mudabbir records the purchase and updates what’s left.">فعّل اختصارات الآيفون مرّة. بعد ما تدفع، إذا وصلتك رسالة بنك تطابق شروطك، الاختصار يرسلها لمدبّر. يسجّل العملية ويحدّث المبلغ المتاح لك.</p>
+<p data-en="Mudabbir learns the category you chose for this café and can use it next time.">ومدبّر يتعلّم من اختيارك لفئة المقهى، عشان يصنّفها لك تلقائيًا المرّة الجاية.</p>
+<button class="primary" id="coffee">جرّب شراء قهوة بـ 22 ريال</button>
 </div></section>
+<section id="features"><div class="wrap"><small data-en="EXPLORE 12 APP SCREENS">جولة في 12 شاشة من التطبيق</small>
+<h2 data-en="From payday to payday">من راتب لراتب</h2>
+<div class="controls"><button id="previous" aria-label="السابق">→</button><b id="count"></b><button id="next" aria-label="التالي">←</button></div>
+<div class="rail"><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/10.jpg" alt="من وين أبدأ؟" data-alt="Where do I start?"><span aria-hidden="true">⤢</span></button><h3 data-en="Where do I start?">من وين أبدأ؟</h3><p data-en="Answer a few questions about your salary, payday and regular bills. In about three minutes you’ll see your first daily amount. The examples use different budgets.">جاوب على أسئلة بسيطة عن راتبك وموعده ومصاريفك الثابتة. خلال حوالي 3 دقايق تشوف أول مبلغ يومي لك. الرقم في كل مثال يتغيّر حسب الميزانية.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/03b.jpg" alt="راتبي ينزل يوم 27" data-alt="I get paid on the 27th"><span aria-hidden="true">⤢</span></button><h3 data-en="I get paid on the 27th">راتبي ينزل يوم 27</h3><p data-en="Your month starts on your payday. Set aside a share for groceries, family, shopping and savings.">شهر ميزانيتك يبدأ يوم راتبك، حتى لو كان آخر الشهر. وزّع راتبك على حصص للأكل والأهل والتسوّق والادّخار.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/03.jpg" alt="كم باقي من حصّتي؟" data-alt="What’s left in each category?"><span aria-hidden="true">⤢</span></button><h3 data-en="What’s left in each category?">كم باقي من حصّتي؟</h3><p data-en="Check what you’ve spent and what’s left in each category. Adjust your plan when life changes.">افتح حصّة المصروف وشوف كم صرفت وكم باقي. تقدر تعدّل خطتك إذا تغيّرت احتياجاتك.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/02.jpg" alt="كيف أفعّل رسايل البنك؟" data-alt="How do I set up bank texts?"><span aria-hidden="true">⤢</span></button><h3 data-en="How do I set up bank texts?">كيف أفعّل رسايل البنك؟</h3><p data-en="Choose your bank and follow the iPhone Shortcuts steps. Supported banks include Al Rajhi, Al Ahli, Alinma, SAB and STC Bank.">اختَر بنكك واتبع الخطوات في اختصارات الآيفون. مدبّر يدعم بنوك منها الراجحي والأهلي والإنماء وساب وSTC Bank.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/06.jpg" alt="دفعت كاش؟" data-alt="Paid in cash?"><span aria-hidden="true">⤢</span></button><h3 data-en="Paid in cash?">دفعت كاش؟</h3><p data-en="Use the + button to log cash in two taps. Suggested categories change throughout the day, like coffee in the morning.">سجّل المبلغ من زر + بضغْطتين. مدبّر يقترح لك فئات حسب الوقت، مثل القهوة في الصباح.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/04.jpg" alt="وش باقي عليّ؟" data-alt="What’s still due?"><span aria-hidden="true">⤢</span></button><h3 data-en="What’s still due?">وش باقي عليّ؟</h3><p data-en="Rent, bills, Tabby and Tamara payments and even a driver’s salary count toward your commitments before you see what’s available.">الإيجار والفواتير وأقساط تابي وتمارا وحتى راتب السائق تدخل في الحسبة قبل ما يطلع لك المتاح للصرف.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/04b.jpg" alt="متى تخلص أقساطي؟" data-alt="When do my installments end?"><span aria-hidden="true">⤢</span></button><h3 data-en="When do my installments end?">متى تخلص أقساطي؟</h3><p data-en="See upcoming payments and when it’s your turn to collect the savings circle payout. Track what you owe friends and what they owe you.">شوف كيف تتغيّر دفعاتك في الشهور الجاية، ومتى يجي دورك في الجمعية. وتابع كم لك وعليك مع الأهل والأصدقاء.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/09.jpg" alt="متى موعد الفاتورة؟" data-alt="When is the next bill?"><span aria-hidden="true">⤢</span></button><h3 data-en="When is the next bill?">متى موعد الفاتورة؟</h3><p data-en="See Hijri and Gregorian dates together, with a countdown to each payment.">التقويم يجمع لك المواعيد بالهجري والميلادي ويبيّن كم يوم باقي على كل دفعة.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/05.jpg" alt="ألحق أجمع للسفرة؟" data-alt="Can I save enough for that trip?"><span aria-hidden="true">⤢</span></button><h3 data-en="Can I save enough for that trip?">ألحق أجمع للسفرة؟</h3><p data-en="Give your trip or Eid fund a target date. For SAR 3,000 over six paydays, set aside SAR 500 each time and watch the jar fill up.">حطّ هدف وتاريخ للسفرة أو العيد. لو تحتاج 3,000 ريال وباقي 6 رواتب، خصّص 500 ريال من كل راتب وشوف حصّالتك تكبر.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/07.jpg" alt="هل مصروفي بيكفيني؟" data-alt="Am I on track?"><span aria-hidden="true">⤢</span></button><h3 data-en="Am I on track?">هل مصروفي بيكفيني؟</h3><p data-en="Check your pace and see where you could end the month if you keep spending at the same rate.">شوف إذا صرفك ماشي على خطتك وتوقّع كم بيبقى لك آخر الشهر لو استمرّيت بنفس المعدّل.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/07b.jpg" alt="وين راح راتبي؟" data-alt="Where did my salary go?"><span aria-hidden="true">⤢</span></button><h3 data-en="Where did my salary go?">وين راح راتبي؟</h3><p data-en="Compare months and find your top shops. You might discover how much those small lunch orders add up to.">قارن صرفك بالشهر اللي فات وشوف أكثر المحلات اللي صرفت فيها. يمكن تكتشف إن طلبات الغدا الصغيرة جمعت مبلغ كبير.</p></article><article><button class="shot"><img loading="lazy" width="780" height="1695" src="landing/08.jpg" alt="أحد جنبي يشوف المبالغ؟" data-alt="Can I hide my numbers?"><span aria-hidden="true">⤢</span></button><h3 data-en="Can I hide my numbers?">أحد جنبي يشوف المبالغ؟</h3><p data-en="Hide amounts when someone’s looking over your shoulder and lock Mudabbir with Face ID on supported devices.">اخفِ المبالغ وأنت تفتح التطبيق قدام أحد، وفعّل قفل بصمة الوجه على الأجهزة الداعمة.</p></article></div></div></section>
 <section id="trust" class="wrap"><svg><use href="#shield"/></svg><h2 data-en="You decide what to share">رسائل البنك؟ القرار لك</h2>
 <p data-en="Use Mudabbir manually without a bank login. If you enable Shortcuts, it passes the text of messages matching your rules to Mudabbir for processing on your iPhone. You can turn it off anytime.">تقدر تستخدم مدبّر يدويًا بدون ربط حسابك البنكي. إذا فعّلت الاختصارات، تمرّر لمدبّر نص الرسائل اللي تطابق شروطك، ويعالجها على آيفونك. وتقدر توقفها متى ما تبي.</p>
-<a href="privacy/" data-en="Read the privacy policy">اقرأ سياسة الخصوصية</a></section>
+<a href="privacy/" data-en="Read the privacy policy">اقرأ سياسة الخصوصية</a>
+<div class="faq">
+<details><summary data-en="Can Mudabbir move my money?">مدبّر يقدر يسحب أو يحوّل فلوس؟</summary><p data-en="No. Mudabbir tracks your plan on your iPhone. A savings jar shows what to put aside. You move the money yourself.">لا. مدبّر يرتّب ميزانيتك على جوالك. الحصّالة تبيّن لك كم تخصّص لهدفك، وأنت اللي تحوّل الفلوس بنفسك.</p></details>
+<details><summary data-en="Do I need an account or a bank password?">لازم أسجّل أو أعطيه كلمة سر البنك؟</summary><p data-en="No sign-up or bank password is needed. You can start with manual entries and leave Shortcuts off.">ما تحتاج تسجّل حساب ولا تدخل كلمة سر البنك. ابدأ بتسجيل مصاريفك يدويًا وخَلّ الاختصارات مقفلة إذا تفضّل.</p></details>
+<details><summary data-en="How accurate is my daily number?">كيف أتأكّد من الحسبة؟</summary><p data-en="It depends on the amounts you enter and purchases recorded. Add any missing expenses and open the calculation breakdown to see each deduction.">الحسبة تعتمد على الأرقام اللي تدخلها والعمليات اللي تتسجّل. أضف أي مصروف ناقص وافتح «كيف حسبناه» عشان تشوف كل مبلغ انخصم.</p></details>
+</div></section>
+<section class="end"><img src="landing/icon.png" alt="" width="78" height="78"><h2 data-en="What’s your daily number?">وأنت، كم تقدر تصرف اليوم؟</h2><button class="try gold" data-en="Calculate my daily amount">احسب مصروفي اليومي</button><div data-en="Mudabbir is coming soon to iPhone in Arabic and English.">مدبّر قريبًا على الآيفون بالعربي والإنجليزي.</div></section>
 <footer class="wrap"><a class="brand" href="#top"><img src="landing/icon.png" alt="" width="38" height="38"><span data-en="Mudabbir">مدبّر</span></a><a href="support/" data-en="Help & support">الدعم والمساعدة</a><button class="try" data-en="Try the calculator">جرّب الحاسبة</button></footer>
 <dialog aria-labelledby="title"><form method="dialog"><button id="close" aria-label="إغلاق" data-label="Close">×</button></form>
 <h2 id="title" data-en="Until payday">لين الراتب</h2><p data-en="Edit the sample amounts in SAR. Your numbers stay in this page and reset when you close the calculator.">غيّر أرقام المثال بالريال. الأرقام تبقى في هالصفحة وتنمسح إذا قفلت الحاسبة.</p>
@@ -55,4 +77,4 @@
 <label><span data-en="Days left">الأيام الباقية</span><input inputmode="numeric" value="12"></label>
 <output aria-live="polite"></output>
 </form></dialog>
-</body></html>
+<dialog class="zoom"><form method="dialog"><button id="dismiss" aria-label="إغلاق">×</button></form><img alt=""></dialog></body></html>

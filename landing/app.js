@@ -1,34 +1,29 @@
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
-const modal=$('dialog'),form=$('#values'),screenImage=$('#screen');
+const modal=$('dialog'),form=$('#values');
 let en=false;
 let timer;
 const title=document.title;
 const labels=all('[data-en]').map(node=>[node,node.textContent]);
-function select(btn){
- all('#choices button').forEach(b=>b.setAttribute('aria-expanded',String(b===btn)));
- clearTimeout(timer);
- $('#purchase').hidden=btn.dataset.image!=='02';
- $('#receipt').textContent='';
- $('#coffee').disabled=false;
- screenImage.src='landing/'+btn.dataset.image+'.jpg';
- screenImage.alt=btn.firstElementChild.textContent;
-}
-all('#choices button').forEach(b=>b.onclick=()=>select(b));
 function language(){
  en=location.hash==='#en'||new URLSearchParams(location.search).get('lang')==='en';
  document.documentElement.lang=en?'en':'ar';
  document.documentElement.dir=en?'ltr':'rtl';
  document.title=en?'Mudabbir | How much can you spend until payday?':title;
  labels.forEach(([n,ar])=>n.textContent=en?n.dataset.en:ar);
- const home=$('[data-alt]');
+ all('[data-alt]').forEach(home=>{
  home.dataset.ar??=home.alt;
  home.alt=en?home.dataset.alt:home.dataset.ar;
+ });
+ $('#dismiss').ariaLabel=en?'Close':'إغلاق';
+ $('#previous').ariaLabel=en?'Previous':'السابق';
+ $('#next').ariaLabel=en?'Next':'التالي';
+ $('#previous').textContent=en?'←':'→';
+ $('#next').textContent=en?'→':'←';
  $('#close').ariaLabel=en?'Close':'إغلاق';
  all('a[href^="support/"],a[href^="privacy/"]').forEach(a=>a.hash=en?'en':'ar');
- select($('#choices [aria-expanded=true]'));
+ resetCoffee();position();
 }
 $('#lang').onclick=()=>{history.replaceState(null,'',location.pathname+(en?'':'?lang=en'));language()};
-language();
 const num=s=>Number(s.trim().replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).replace(/[٬,]/g,'').replace('٫','.'));
 function calculate(){
  const inputs=all('#values input'),v=inputs.map(i=>num(i.value)),out=$('output');
@@ -49,12 +44,56 @@ all('.try').forEach(b=>b.onclick=()=>{calculate();modal.showModal()});
 modal.onclose=()=>{form.reset();$('output').textContent=''};
 
 
+function notice(title,body){
+ $('#noticeTitle').textContent=title;
+ $('#receipt').textContent=body;
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+ $('.notice').animate([{transform:'translateY(15px)'},{opacity:1,transform:'none'}],{duration:350});
+}
+function resetCoffee(){
+ clearTimeout(timer);
+ $('#coffee').disabled=false;
+ $('#coffee').textContent=en?'Simulate a SAR 22 coffee':'جرّب شراء قهوة بـ 22 ريال';
+ notice(en?'Before coffee':'قبل القهوة',en?'SAR 2,886 available':'المتاح 2,886 ريال');
+}
 $('#coffee').onclick=()=>{
- const receipt=$('#receipt'),btn=$('#coffee');
+ const btn=$('#coffee');
  btn.disabled=true;
- receipt.textContent=en?'Example bank SMS · Coffee purchase, SAR 22':'مثال لرسالة البنك · عملية شراء قهوة بـ 22 ريال';
+ btn.textContent=en?'Simulating purchase…':'جاري عرض المثال…';
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(innerWidth<800) $('.photo').scrollIntoView({block:'center',behavior:reduced?'instant':'smooth'});
+ notice(en?'Payment complete':'تم الدفع',en?'Coffee · SAR 22':'قهوة بـ 22 ريال');
  timer=setTimeout(()=>{
- receipt.textContent=en?'Logged via Shortcuts · SAR 2,886 − 22 = 2,864 left':'تسجّلت عبر الاختصارات · المتاح نزل من 2,886 إلى 2,864 ريال';
- btn.disabled=false;
- },1700);
+ notice(en?'Bank SMS':'رسالة من البنك',en?'Card purchase · SAR 22 at the café':'شراء بالبطاقة بمبلغ 22 ريال من المقهى');
+ timer=setTimeout(()=>{
+ notice(en?'Mudabbir · Coffee logged':'مدبّر · تسجّلت القهوة',en?'SAR 2,886 − 22 = 2,864 left':'المتاح نزل من 2,886 إلى 2,864 ريال');
+ btn.textContent=en?'Replay example':'أعد المثال';btn.disabled=false;
+ },1800);
+ },1400);
 };
+function position(){
+ const rail=$('.rail'),unit=$('article').offsetWidth+24;
+ const n=1+Math.round(Math.abs(rail.scrollLeft)/unit);
+ const end=Math.min(12,n+Math.round(rail.clientWidth/unit)-1);
+ $('#count').textContent=(end>n?n+'–'+end:n)+' / 12';
+ $('#previous').disabled=Math.abs(rail.scrollLeft)<2;
+ $('#next').disabled=rail.clientWidth+Math.abs(rail.scrollLeft)>=rail.scrollWidth-2;
+}
+const rail=$('.rail');
+language();
+rail.onscroll=position;
+window.addEventListener('resize',position);
+for(const [selector,dir] of [['#previous',-1],['#next',1]]){
+ $(selector).onclick=()=>rail.scrollBy({left:(en?1:-1)*dir*($('article').offsetWidth+24)});
+}
+all('.shot').forEach(button=>button.onclick=()=>{
+ const img=button.querySelector('img'),zoom=$('.zoom img');
+ zoom.src=img.src;zoom.alt=img.alt;$('.zoom').showModal();
+});
+$('.zoom').onclick=e=>{if(e.target===$('.zoom'))$('.zoom').close()};
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
+ if(e.isIntersecting){e.target.classList.add('shown');observer.unobserve(e.target)}
+}),{threshold:.15});
+all('.reveal').forEach(el=>observer.observe(el));
+
+window.addEventListener("load", position);
